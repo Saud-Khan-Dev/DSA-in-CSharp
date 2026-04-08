@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "SPld2jsPeW4=",
+  "success": true,
+  "projectFilePath": "/home/saud/Work/Coding_Env/C# Projects With DotnetCore/DSA_Implentaion/DSA_Implentaion.csproj",
+  "expectedPackageFiles": [
+    "/home/saud/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.4/microsoft.aspnetcore.app.ref.10.0.4.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "projectPath": "/home/saud/Work/Coding_Env/C# Projects With DotnetCore/DSA_Implentaion/DSA_Implentaion.csproj",
+      "warningLevel": 1,
+      "filePath": "/home/saud/Work/Coding_Env/C# Projects With DotnetCore/DSA_Implentaion/DSA_Implentaion.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
